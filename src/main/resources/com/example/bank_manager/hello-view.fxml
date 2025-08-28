@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.bank_manager.Controller"
+      prefWidth="720">
+
+    <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+
+    <HBox spacing="8">
+        <Label text="Type:"/>
+        <ComboBox fx:id="typeCombo" prefWidth="140"/>
+        <Label text="Owner:"/>
+        <TextField fx:id="ownerField" prefWidth="180"/>
+        <Label text="Number:"/>
+        <TextField fx:id="numberField" prefWidth="160"/>
+        <Label text="Balance:"/>
+        <TextField fx:id="balanceField" prefWidth="100"/>
+    </HBox>
+
+    <HBox spacing="8">
+        <Label text="Overdraft:"/>
+        <TextField fx:id="overdraftField" prefWidth="120"/>
+        <Label text="Interest %:"/>
+        <TextField fx:id="interestField" prefWidth="120"/>
+        <Button fx:id="createBtn" text="Create" prefWidth="100"/>
+        <Button fx:id="applyInterestBtn" text="Apply Interest" prefWidth="120"/>
+    </HBox>
+
+    <Label text="Accounts:"/>
+    <ListView fx:id="listView" VBox.vgrow="ALWAYS"/>
+
+    <HBox spacing="8">
+        <Button fx:id="depositBtn" text="Deposit" prefWidth="100"/>
+        <Button fx:id="withdrawBtn" text="Withdraw" prefWidth="100"/>
+        <Button fx:id="deleteBtn" text="Delete" prefWidth="100"/>
+    </HBox>
+
+</VBox>
