@@ -13,7 +13,9 @@ public class DataController {
         List<Account> list = new ArrayList<>();
         for (String line : FileAccess.readAllLines()) {
             Account a = parse(line);
-            if (a != null) list.add(a);
+            if (a != null){
+                list.add(a);
+            }
         }
         return list;
     }
@@ -24,7 +26,10 @@ public class DataController {
 
     private Account parse(String line) {
         String[] t = line.split(";");
-        if (t.length < 4) return null;
+
+        if (t.length < 4) {
+            return null;
+        }
         String type = t[0];
         String owner = t[1];
         String number = t[2];
